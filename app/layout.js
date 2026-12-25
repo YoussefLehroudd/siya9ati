@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'SIYA9ATI | Code de la route'}; export default function Layout({children}){return <html lang="ar"><body>{children}</body></html>}
