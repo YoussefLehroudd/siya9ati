@@ -9,5 +9,11 @@ header.siteNav{display:flex;align-items:center;justify-content:space-between;gap
 /* Full viewport exam */
 body:has(main.examMain){background:#101827}main.examMain{width:100%;max-width:none!important;margin:0;padding:0!important;height:100dvh;overflow:hidden}main.examMain>header.siteNav{display:none!important}main.examMain section.exam{width:100%;max-width:none!important;height:100dvh;min-height:0;margin:0!important;border-radius:0!important;display:flex;flex-direction:column;box-shadow:none;overflow:auto}.examMain .examToolbar,.examMain .examStatus,.examMain .examPad,.examMain .examText,.examMain .examFeedback{flex-shrink:0}.examMain .examVisual{flex:1 1 0;min-height:100px;aspect-ratio:auto}.examMain .examVisual img{width:100%;height:100%;object-fit:contain}.examMain .examText{font-size:clamp(15px,2vh,22px);padding:8px 24px}.examMain .examText h2{font-size:clamp(18px,2.6vh,28px)}.examMain .examPad{grid-template-columns:1fr 3fr 1fr}.examMain .examPad button{min-height:clamp(44px,8vh,90px)}@media(max-height:600px){.examMain .examToolbar{padding:4px 12px}.examMain .examStatus{min-height:36px}.examMain .examText{line-height:1.2}.examMain .examPad button{min-height:36px}}
 
-/* Give the question illustration more room without cropping. */
-@media(min-width:900px){.examMain .examVisual{flex:1 0 auto;min-height:clamp(320px,49dvh,620px)}.examMain .examVisual img{object-fit:contain}.examMain .examToolbar{padding-block:8px}.examMain .examText{padding-block:6px}}
+
+/* Fit the entire exam in the viewport; image uses only remaining space. */
+html:has(main.examMain),body:has(main.examMain){margin:0!important;padding:0!important;overflow:hidden!important;height:100dvh}
+main.examMain section.exam{overflow:hidden!important;box-sizing:border-box}
+.examMain .examVisual{flex:1 1 0!important;min-height:0!important;position:relative;overflow:hidden}
+.examMain .examVisual img{position:absolute;inset:0;width:100%;height:100%;max-height:100%;object-fit:contain}
+.examMain .examToolbar{padding:5px 12px}.examMain .examStatus{min-height:42px}.examMain .examText{padding:6px 20px;line-height:1.25}.examMain .examText div{padding:2px 6px}.examMain .examPad{padding:5px;gap:5px}.examMain .examPad button{min-height:clamp(32px,5.5dvh,58px);padding:3px;font-size:clamp(20px,3.5dvh,32px)}.examMain .numberKeys,.examMain .sideKeys{gap:5px}.examMain .confirmKey svg{width:30px;height:30px}
+@media(max-height:650px){.examMain .examToolbar button{width:36px;height:36px}.examMain .examText{font-size:14px;line-height:1.15}.examMain .examText h2{font-size:17px;margin-bottom:4px}.examMain .timer,.examMain .examCount{padding:5px 10px;font-size:20px}.examMain .examPad button{min-height:30px}.examMain .answerSlots span{height:32px}}
