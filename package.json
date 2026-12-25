@@ -1,0 +1,17 @@
+{
+  "name": "siya9ati",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@neondatabase/serverless": "^1.0.0",
+    "cloudinary": "^2.7.0"
+  }
+}
